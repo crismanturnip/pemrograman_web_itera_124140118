@@ -54,6 +54,10 @@ npm run dev
 
 Buka alamat Vite yang ditampilkan di terminal (biasanya `http://localhost:5173`). Frontend menyediakan daftar, detail, tambah, ubah, dan hapus produk sesuai bagian bonus materi. Form produk mengambil kategori aktif dari endpoint `/api/v1/categories` agar `category_id` yang diwajibkan API dapat dipilih.
 
+### Screenshot Frontend
+
+![Tampilan daftar produk React](products-frontend/screenshots/product-list.png)
+
 ## Endpoint
 
 | Method | URL | Fungsi | Status sukses |
