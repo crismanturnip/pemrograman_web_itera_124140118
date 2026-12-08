@@ -43,6 +43,17 @@ pytest
 
 Migrasi awal dibuat dengan `alembic -c development.ini revision --autogenerate -m "Create category and product models"`. Saat memasang proyek dari repositori, cukup jalankan `upgrade head` karena revisinya sudah ada.
 
+## Frontend React (Bonus)
+
+Jalankan server Pyramid terlebih dahulu di `http://localhost:6543`. Buka terminal lain pada folder `crismanpanorangiturnip_124140118_pertemuan7/products-frontend`, lalu jalankan:
+
+```powershell
+npm install
+npm run dev
+```
+
+Buka alamat Vite yang ditampilkan di terminal (biasanya `http://localhost:5173`). Frontend menyediakan daftar, detail, tambah, ubah, dan hapus produk sesuai bagian bonus materi. Form produk mengambil kategori aktif dari endpoint `/api/v1/categories` agar `category_id` yang diwajibkan API dapat dipilih.
+
 ## Endpoint
 
 | Method | URL | Fungsi | Status sukses |
